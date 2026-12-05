@@ -1,0 +1,153 @@
+{
+  "selected_model": "LogisticRegression",
+  "selection_reason": "تعادل 6 موديلات ضمن أقل من 1 SD (0.0665) من الأعلى (BernoulliNB: 0.8939): [BernoulliNB, LogisticRegression, RandomForestClassifier, HistGradientBoostingClassifier, LinearSVC (Calibrated), KNeighborsClassifier]، فاختير **LogisticRegression** لأنه الأبسط والأسرع والأسهل تفسيراً (رتبة البساطة 1).",
+  "best_params": {
+    "clf__C": 0.1,
+    "clf__class_weight": "balanced"
+  },
+  "features": [
+    "a/b testing",
+    "agile",
+    "airflow",
+    "angular",
+    "aws",
+    "azure",
+    "bigquery",
+    "c#",
+    "c++",
+    "ci/cd",
+    "communication",
+    "data modeling",
+    "data visualization",
+    "data warehouse",
+    "dbt",
+    "deep learning",
+    "django",
+    "docker",
+    "etl",
+    "excel",
+    "fastapi",
+    "figma",
+    "flask",
+    "gcp",
+    "git",
+    "go",
+    "google analytics",
+    "graphql",
+    "hadoop",
+    "html/css",
+    "java",
+    "javascript",
+    "jira",
+    "kafka",
+    "kotlin",
+    "kubernetes",
+    "linux",
+    "llm",
+    "looker",
+    "machine learning",
+    "microservices",
+    "mongodb",
+    "mysql",
+    "nlp",
+    "node.js",
+    "numpy",
+    "pandas",
+    "php",
+    "power bi",
+    "python",
+    "pytorch",
+    "r",
+    "react",
+    "redis",
+    "redshift",
+    "rest api",
+    "ruby",
+    "rust",
+    "scikit-learn",
+    "security",
+    "snowflake",
+    "spark",
+    "sql",
+    "statistics",
+    "swift",
+    "tableau",
+    "tensorflow",
+    "terraform",
+    "typescript",
+    "vue"
+  ],
+  "labels": [
+    "Backend",
+    "Data Analyst",
+    "Data Engineer"
+  ],
+  "random_state": 42,
+  "trained_at": "2026-12-05T18:23:01.599072+00:00",
+  "sklearn_version": "1.9.0",
+  "is_sample": true,
+  "data_size": {
+    "raw_rows": 160,
+    "source_counts": {
+      "sample": 160
+    },
+    "labeled_rows": 140,
+    "train_rows": 112,
+    "holdout_rows": 28,
+    "class_counts": {
+      "Data Analyst": 80,
+      "Data Engineer": 30,
+      "Backend": 30
+    },
+    "excluded_small_classes": {
+      "Data Scientist/ML": 20
+    },
+    "ambiguous_titles_excluded": 0,
+    "unmatched_titles_excluded": 0
+  },
+  "metrics": {
+    "cv": {
+      "macro_f1_mean": 0.8606423781979338,
+      "macro_f1_std": 0.08371212658231757,
+      "balanced_accuracy_mean": 0.8524216524216525,
+      "balanced_accuracy_std": 0.08540529697465905,
+      "accuracy_mean": 0.8956521739130435,
+      "accuracy_std": 0.0602926453664161,
+      "top3_accuracy_mean": 1.0,
+      "top3_accuracy_std": 0.0,
+      "fit_time_s_mean": 0.008387986666881867,
+      "predict_ms_per_sample_mean": 0.03420480898680682,
+      "model_size_kb": 2.78
+    },
+    "holdout": {
+      "macro_f1": 0.8113344988344989,
+      "balanced_accuracy": 0.8125,
+      "accuracy": 0.8571428571428571,
+      "top3_accuracy": 1.0,
+      "overfit_drop": 0.04930787936343484,
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          1,
+          15,
+          0
+        ],
+        [
+          1,
+          1,
+          4
+        ]
+      ]
+    }
+  },
+  "warnings": [
+    "البيانات بالكامل من source='sample' (بيانات تجريبية مصطنعة)؛ كل الأرقام للتجربة البرمجية وليست أرقام سوق حقيقية.",
+    "حجم الداتا بعد التنظيف قليل (140 عينة < 300)، ما قد يؤثر على ثبات النتائج.",
+    "الفئات غير متوازنة (نسبة الأكبر للأصغر = 2.67:1).",
+    "عدد الفئات بعد استبعاد الفئات الأقل من 30 عينة هو 3 فقط، لذا top-3 accuracy تساوي 1.000 تلقائياً."
+  ]
+}
